@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HellState Store</title>
+<style>
+body{
+background:#0f0f0f;
+color:white;
+font-family:Arial;
+text-align:center;
+margin:0;
+}
+h1{
+margin-top:40px;
+}
+.products{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin:50px;
+}
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:15px;
+width:260px;
+box-shadow:0 0 20px rgba(255,0,0,0.3);
+transition:0.3s;
+}
+.card:hover{
+transform:scale(1.05);
+}
+.card img{
+width:100%;
+border-radius:10px;
+}
+.price{
+color:#ff2a2a;
+font-weight:bold;
+margin:10px 0;
+}
+button{
+background:#ff2a2a;
+border:none;
+padding:10px 20px;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+button:hover{
+background:#cc0000;
+}
+</style>
+</head>
+<body>
+
+<h1>أحدث المنتجات</h1>
+
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Lucky Plucker</h3>
+<p class="price">₪175</p>
+<button>أضف للسلة</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Challenger SRT</h3>
+<p class="price">₪180</p>
+<button>أضف للسلة</button>
+</div>
+
+</div>
+
+</body>
+</html>
